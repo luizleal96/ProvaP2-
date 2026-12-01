@@ -16,7 +16,7 @@ No SQL Editor do Neon, execute:
 CREATE TABLE produtos (
   id SERIAL PRIMARY KEY,
   nome TEXT NOT NULL,
-  preco NUMERIC(10,2) NOT NULL CHECK (preco > 0)
+  preco NUMERIC(10,2) NOT NULL
 );
 ```
 
