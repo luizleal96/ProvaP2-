@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Produtos Neon",
+    "slug": "produtos-neon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true
+  }
+}
