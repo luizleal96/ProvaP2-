@@ -9,8 +9,13 @@
     "ios": "expo start --ios"
   },
   "dependencies": {
-    "expo": "~54.0.0",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
+    "expo": "~58.1.0",
+    "react": "19.3.0",
+    "react-native": "0.88.1"
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.1"
+    }
   }
 }

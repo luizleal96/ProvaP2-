@@ -4,7 +4,7 @@ Aplicativo em React Native com Expo para cadastrar, listar e excluir produtos. O
 
 ## Requisitos
 
-- Node.js 20 ou superior
+- Node.js 22.13 ou superior (requisito do Expo SDK 58)
 - Uma conta/projeto Neon
 - Expo Go ou emulador Android/iOS
 
